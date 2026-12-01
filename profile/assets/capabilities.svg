@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1000 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="cap-title cap-desc" id="capabilities-root">
+  <title id="cap-title">What TEMK does</title>
+  <desc id="cap-desc">Four capabilities: product engineering, cloud and DevOps, applied AI, and quality and security.</desc>
+  <defs>
+      <style>#capabilities-root { font-family: 'Geist', system-ui, sans-serif; }</style>
+  </defs>
+
+  <text x="40" y="40" fill="#0e7490" font-family="'Geist Mono', monospace" font-size="12" letter-spacing="3">WHAT WE DO</text>
+  <text x="40" y="64" fill="#94a3b8" font-family="'Geist Mono', monospace" font-size="10.5">From product discovery to production operations.</text>
+
+  <!-- Card 1 -->
+  <g>
+    <rect x="40" y="96" width="210" height="220" rx="12" fill="#020617" stroke="#22d3ee" stroke-width="1.2" fill-opacity="0.84"/>
+    <rect x="40" y="96" width="210" height="220" rx="12" fill="none" stroke="#22d3ee" stroke-width="1" opacity="0.25" transform="translate(0,3)"/>
+    <rect x="86" y="124" width="44" height="30" rx="4" fill="none" stroke="#22d3ee" stroke-width="1.6"/>
+    <line x1="86" y1="133" x2="130" y2="133" stroke="#22d3ee" stroke-width="1.2"/>
+    <circle cx="92" cy="129" r="1.5" fill="#22d3ee"/><circle cx="97" cy="129" r="1.5" fill="#22d3ee"/>
+    <text x="145" y="192" text-anchor="middle" fill="#e2e8f0" font-size="14" font-weight="600">Product Engineering</text>
+    <text x="145" y="222" text-anchor="middle" fill="#94a3b8" font-family="'Geist Mono', monospace" font-size="9.5">full-stack platforms</text>
+    <text x="145" y="240" text-anchor="middle" fill="#94a3b8" font-family="'Geist Mono', monospace" font-size="9.5">e-commerce · internal tools</text>
+    <rect x="115" y="286" width="60" height="3" rx="1.5" fill="#22d3ee"/>
+  </g>
+
+  <!-- Card 2 -->
+  <g>
+    <rect x="275" y="96" width="210" height="220" rx="12" fill="#020617" stroke="#e879f9" stroke-width="1.2" fill-opacity="0.84"/>
+    <polygon points="380,122 402,134 402,158 380,170 358,158 358,134" fill="none" stroke="#e879f9" stroke-width="1.6"/>
+    <circle cx="380" cy="146" r="3" fill="#e879f9"/>
+    <text x="380" y="192" text-anchor="middle" fill="#e2e8f0" font-size="14" font-weight="600">Cloud &amp; DevOps</text>
+    <text x="380" y="222" text-anchor="middle" fill="#94a3b8" font-family="'Geist Mono', monospace" font-size="9.5">Docker · Podman · Linux</text>
+    <text x="380" y="240" text-anchor="middle" fill="#94a3b8" font-family="'Geist Mono', monospace" font-size="9.5">CI/CD · TLS · observability</text>
+    <rect x="350" y="286" width="60" height="3" rx="1.5" fill="#e879f9"/>
+  </g>
+
+  <!-- Card 3 -->
+  <g>
+    <rect x="510" y="96" width="210" height="220" rx="12" fill="#020617" stroke="#a3e635" stroke-width="1.2" fill-opacity="0.84"/>
+    <circle cx="615" cy="146" r="16" fill="none" stroke="#a3e635" stroke-width="1.6"/>
+    <circle cx="615" cy="146" r="4" fill="#a3e635"/>
+    <line x1="615" y1="126" x2="615" y2="118" stroke="#a3e635" stroke-width="1.6"/>
+    <line x1="615" y1="174" x2="615" y2="166" stroke="#a3e635" stroke-width="1.6"/>
+    <line x1="595" y1="146" x2="587" y2="146" stroke="#a3e635" stroke-width="1.6"/>
+    <line x1="643" y1="146" x2="635" y2="146" stroke="#a3e635" stroke-width="1.6"/>
+    <text x="615" y="192" text-anchor="middle" fill="#e2e8f0" font-size="14" font-weight="600">Applied AI</text>
+    <text x="615" y="222" text-anchor="middle" fill="#94a3b8" font-family="'Geist Mono', monospace" font-size="9.5">RAG · LLM · pgvector</text>
+    <text x="615" y="240" text-anchor="middle" fill="#94a3b8" font-family="'Geist Mono', monospace" font-size="9.5">agents · MCP · evals</text>
+    <rect x="585" y="286" width="60" height="3" rx="1.5" fill="#a3e635"/>
+  </g>
+
+  <!-- Card 4 -->
+  <g>
+    <rect x="745" y="96" width="210" height="220" rx="12" fill="#020617" stroke="#f59e0b" stroke-width="1.2" fill-opacity="0.84"/>
+    <path d="M850 120 L870 128 L870 146 C870 160 860 168 850 174 C840 168 830 160 830 146 L830 128 Z" fill="none" stroke="#f59e0b" stroke-width="1.6"/>
+    <path d="M842 146 L848 152 L859 138" fill="none" stroke="#f59e0b" stroke-width="1.8"/>
+    <text x="850" y="192" text-anchor="middle" fill="#e2e8f0" font-size="14" font-weight="600">Quality &amp; Security</text>
+    <text x="850" y="222" text-anchor="middle" fill="#94a3b8" font-family="'Geist Mono', monospace" font-size="9.5">unit · integration · E2E</text>
+    <text x="850" y="240" text-anchor="middle" fill="#94a3b8" font-family="'Geist Mono', monospace" font-size="9.5">SAST · SCA · secrets</text>
+    <rect x="820" y="286" width="60" height="3" rx="1.5" fill="#f59e0b"/>
+  </g>
+
+  <text x="500" y="346" text-anchor="middle" fill="#64748b" font-family="'Geist Mono', monospace" font-size="9" letter-spacing="2">DESIGN · BUILD · SHIP · OPERATE</text>
+</svg>

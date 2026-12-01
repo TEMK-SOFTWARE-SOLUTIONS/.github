@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TEMK · SDLC</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>* { box-sizing: border-box; margin: 0; padding: 0; } body { background: transparent; font-family: 'Geist', system-ui, sans-serif; }</style>
+</head>
+<body>
+<svg viewBox="0 0 1000 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="sdlc-title sdlc-desc">
+  <title id="sdlc-title">Software delivery lifecycle</title>
+  <desc id="sdlc-desc">Seven stages — discover, design, build, test, secure, deploy, operate — connected in a loop with a feedback path and quality gates.</desc>
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#64748b"/></marker>
+    <marker id="arr-cyan" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#22d3ee"/></marker>
+  </defs>
+
+  <text x="40" y="38" fill="#0e7490" font-family="'Geist Mono', monospace" font-size="12" letter-spacing="3">THE FULL SDLC</text>
+  <text x="40" y="62" fill="#94a3b8" font-family="'Geist Mono', monospace" font-size="10.5">Short iterations, automated quality gates, and a loop that never stops.</text>
+
+  <!-- connectors -->
+  <line x1="151" y1="165" x2="167" y2="165" stroke="#64748b" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="287" y1="165" x2="303" y2="165" stroke="#64748b" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="423" y1="165" x2="439" y2="165" stroke="#64748b" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="559" y1="165" x2="575" y2="165" stroke="#64748b" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="695" y1="165" x2="711" y2="165" stroke="#64748b" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="831" y1="165" x2="847" y2="165" stroke="#64748b" stroke-width="1.2" marker-end="url(#arr)"/>
+
+  <!-- feedback loop -->
+  <path d="M908 200 L908 300 L92 300 L92 200" fill="none" stroke="#22d3ee" stroke-width="1.3" stroke-dasharray="5,4" marker-end="url(#arr-cyan)"/>
+  <rect x="430" y="290" width="140" height="20" rx="4" fill="rgba(2,6,23,0.88)" stroke="#22d3ee" stroke-width="0.8"/>
+  <text x="500" y="304" text-anchor="middle" fill="#67e8f9" font-family="'Geist Mono', monospace" font-size="9" letter-spacing="1.5">FEEDBACK LOOP</text>
+
+  <!-- nodes -->
+  <g>
+    <rect x="33" y="130" width="118" height="70" rx="10" fill="rgba(2,6,23,0.65)" stroke="#22d3ee" stroke-width="1.2"/>
+    <text x="92" y="120" text-anchor="middle" fill="#64748b" font-family="'Geist Mono', monospace" font-size="9">01</text>
+    <text x="92" y="160" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">Discover</text>
+    <text x="92" y="182" text-anchor="middle" fill="#94a3b8" font-family="'Geist Mono', monospace" font-size="8.5">goals · ADRs</text>
+  </g>
+  <g>
+    <rect x="169" y="130" width="118" height="70" rx="10" fill="rgba(2,6,23,0.65)" stroke="#e879f9" stroke-width="1.2"/>
+    <text x="228" y="120" text-anchor="middle" fill="#64748b" font-family="'Geist Mono', monospace" font-size="9">02</text>
+    <text x="228" y="160" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">Design</text>
+    <text x="228" y="182" text-anchor="middle" fill="#94a3b8" font-family="'Geist Mono', monospace" font-size="8.5">clean arch</text>
+  </g>
+  <g>
+    <rect x="305" y="130" width="118" height="70" rx="10" fill="rgba(2,6,23,0.65)" stroke="#a78bfa" stroke-width="1.2"/>
+    <text x="364" y="120" text-anchor="middle" fill="#64748b" font-family="'Geist Mono', monospace" font-size="9">03</text>
+    <text x="364" y="160" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">Build</text>
+    <text x="364" y="182" text-anchor="middle" fill="#94a3b8" font-family="'Geist Mono', monospace" font-size="8.5">CI · review</text>
+  </g>
+  <g>
+    <rect x="441" y="130" width="118" height="70" rx="10" fill="rgba(2,6,23,0.65)" stroke="#a3e635" stroke-width="1.2"/>
+    <text x="500" y="120" text-anchor="middle" fill="#64748b" font-family="'Geist Mono', monospace" font-size="9">04</text>
+    <text x="500" y="160" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">Test</text>
+    <text x="500" y="182" text-anchor="middle" fill="#94a3b8" font-family="'Geist Mono', monospace" font-size="8.5">unit · E2E</text>
+  </g>
+  <g>
+    <rect x="577" y="130" width="118" height="70" rx="10" fill="rgba(2,6,23,0.65)" stroke="#f59e0b" stroke-width="1.2"/>
+    <text x="636" y="120" text-anchor="middle" fill="#64748b" font-family="'Geist Mono', monospace" font-size="9">05</text>
+    <text x="636" y="160" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">Secure</text>
+    <text x="636" y="182" text-anchor="middle" fill="#94a3b8" font-family="'Geist Mono', monospace" font-size="8.5">SAST · SCA</text>
+  </g>
+  <g>
+    <rect x="713" y="130" width="118" height="70" rx="10" fill="rgba(2,6,23,0.65)" stroke="#22d3ee" stroke-width="1.2"/>
+    <text x="772" y="120" text-anchor="middle" fill="#64748b" font-family="'Geist Mono', monospace" font-size="9">06</text>
+    <text x="772" y="160" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">Deploy</text>
+    <text x="772" y="182" text-anchor="middle" fill="#94a3b8" font-family="'Geist Mono', monospace" font-size="8.5">CD · rollback</text>
+  </g>
+  <g>
+    <rect x="849" y="130" width="118" height="70" rx="10" fill="rgba(2,6,23,0.65)" stroke="#e879f9" stroke-width="1.2"/>
+    <text x="908" y="120" text-anchor="middle" fill="#64748b" font-family="'Geist Mono', monospace" font-size="9">07</text>
+    <text x="908" y="160" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">Operate</text>
+    <text x="908" y="182" text-anchor="middle" fill="#94a3b8" font-family="'Geist Mono', monospace" font-size="8.5">SLOs · metrics</text>
+  </g>
+
+  <rect x="180" y="340" width="640" height="22" rx="4" fill="rgba(2,6,23,0.80)" stroke="#334155" stroke-width="0.8"/>
+  <text x="500" y="355" text-anchor="middle" fill="#94a3b8" font-family="'Geist Mono', monospace" font-size="9" letter-spacing="1">QUALITY GATES · UNIT · INTEGRATION · E2E · SAST · SCA · SECRETS</text>
+</svg>
+</body>
+</html>
